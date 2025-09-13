@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skymun</title>
+  <meta name="description" content="SkyMUN is Kandinsky College's very own Model United Nations event for experienced and new delegates alike.">
+  <meta name="robots" content="index, follow">
+  
+  <link rel="apple-touch-icon" sizes="180x180" href="/imag/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="/imag/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="/imag/favicon-16x16.png">
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjoiIiwic2hvcnRfbmFtZSI6IiIsImljb25zIjpbeyJzcmMiOiIvYW5kcm9pZC1jaHJvbWUtMTkyeDE5Mi5wbmciLCJzaXplcyI6IjE5MngxOTIiLCJ0eXBlIjoiaW1hZ2UvcG5nIn0seyJzcmMiOiIvYW5kcm9pZC1jaHJvbWUtNTEyeDUxMi5wbmciLCJzaXplcyI6IjUxMng1MTIiLCJ0eXBlIjoiaW1hZ2UvcG5nIn1dLCJ0aGVtZV9jb2xvciI6IiNmZmZmZmYiLCJiYWNrZ3JvdW5kX2NvbG9yIjoiI2ZmZmZmZiIsImRpc3BsYXkiOiJzdGFuZGFsb25lIn0=">
+  <!-- Replace link imports with JavaScript or server-side includes if necessary -->
+  <script type="module" crossorigin src="/assets/main.js"></script>
+  <link rel="stylesheet" href="/assets/main.css">
+</head>
+<body>
+  <div class="bg-[url('/imag/frontpage2.jpg')] bg-cover bg-center bg-scroll bg-no-repeat grid justify-center items-center grid-cols-1 grid-rows-2 w-full">
+    <a class="flex justify-center" href="/"><img alt="Image" src="/imag/SkyMUN_Logo_Blue_Text.svg" class="h-40 p-10 mx-auto sm:mx-8" alt="Logo home"></a>
+    <h1 class="text-white font-semibold text-center align-middle text-2xl px-5 md:px-40 tracking-widest py-5 md:py-10">Welcome! The third edition of SkyMUN will take place on the 29th, 30th of November and the 1st of December 2024 at Kandinsky College Nijmegen.</h1>
+    <h1 class="text-white font-semibold text-center align-middle text-2xl px-5 md:px-40 tracking-widest py-5 md:py-10">The Registrations are open!</h1>
+  </div>
+  <nav class="bg-background mx-auto w-full rounded-y-md border-y-contrast border-2">
+    <ul class="inline sm:flex sm:p-3 h-14 sm:h-16 justify-center px-16" x-data="{enabled: true, mobile: false, onMobile() {if(window.innerWidth < 768) {this.mobile = true; this.enabled = false} else {this.enabled = true} } } ">
+      <li x-collapse x-init="onMobile" x-show="enabled" class="lg:text-lg mt-2 sm:hover:border-b-2 sm:hover:border-b-accent hover:border-dotted active:border-b-2 active:border-b-secondary mx-1.5 sm:mx-6 text-primary">
+        <a href="/">Home</a>
+      </li>
+      <li x-collapse x-init="onMobile" x-show="enabled" class="lg:text-lg mt-2 sm:hover:border-b-2 sm:hover:border-b-accent hover:border-dotted active:border-b-2 active:border-b-secondary mx-1.5 sm:mx-6 text-primary">
+        <a href="{{ url_for('serve_html', filename='Theme.html') }}">Theme</a>
+      </li>
+      <li x-collapse x-show="enabled" class="lg:text-lg mt-2 sm:hover:border-b-2 sm:hover:border-b-accent hover:border-dotted active:border-b-2 active:border-b-secondary mx-1.5 sm:mx-6 text-primary">
+        <a href="{{ url_for('serve_html', filename='conference.html') }}">About the Conference</a>
+      </li>
+      <li x-collapse x-show="enabled" class="lg:text-lg mt-2 sm:hover:border-b-2 sm:hover:border-b-accent hover:border-dotted active-border-b-2 active-border-b-secondary mx-1.5 sm:mx-6 text-primary">
+        <a href="{{ url_for('serve_html', filename='committees.html') }}">Committees and Issues</a>
+      </li>
+      <li x-collapse x-show="enabled" class="lg:text-lg mt-2 sm:hover:border-b-2 sm:hover:border-b-accent hover-border-dotted active-border-b-2 active-border-b-secondary mx-1.5 sm:mx-6 text-primary">
+        <a href="{{ url_for('serve_html', filename='schedule.html') }}">Schedule</a>
+      </li>        
+      <li x-collapse x-show="enabled" class="lg:text-lg mt-2 sm:hover-border-b-2 sm:hover-border-b-accent hover-border-dotted active-border-b-2 active-border-b-secondary mx-1.5 sm:mx-6 text-primary">
+        <a href="{{ url_for('serve_html', filename='sponsors.html') }}">Sponsors</a>
+      </li>
+      <li x-cloak x-show="enabled && mobile" x-collapse class="w-full mt-1 mx-1.5 sm:mx-6 py-0.5 text-white">
+        <button @click="enabled = !enabled" class="rounded-full p-2.5 text-center align-middle bg-primary text-white">Hide menu</button>
+      </li>
+      <li x-cloak x-show="!enabled && mobile" x-collapse class="mt-1 mx-1.5 sm:mx-6 py-3">
+        <button @click="enabled = !enabled" class="rounded-full p-2.5 text-center align-middle bg-primary text-white">Menu</button>
+      </li>
+    </ul>
+  </nav>
+  <section class="flex flex-wrap justify-center shrink mb-24 mt-10">
+    <div class="sm:w-1/2 mx-5 h-min px-auto">
+      <h2 class="text-2xl text-center text-primary font-semibold pb-6">What is SkyMUN?</h2>
+      <p class="text-lg indent-6">SkyMUN is short for a Model United Nations hosted at Kandinsky College Nijmegen. In December 2022 a first edition of our conference was established. During our three-day conference students get a chance to imitate the procedures of the United Nations whilst debating and resolving serious topics. SkyMUN is a great introduction to formality and protocol, but also features fun sides such as our Saturday night party, workshops, and much more – we believe room for socializing and making friends is just as important as the academic skills that are gained!</p>
+    </div>
+  </section>
+  <section class="flex flex-wrap justify-center shrink mb-24">
+    <div class="sm:w-1/2 mx-5 h-min px-auto">
+      <h2 class="text-2xl text-center text-primary pb-3 font-semibold">SkyMUN's 2024 theme:</h2>
+      <h2 class="text-2xl italic text-center pb-4">Reducing inequalities within and among nations to develop the global community</h2>
+      <hr>
+      <p class="text-lg indent-6">In the world of today, we are faced with many global issues. Issues like climate change,
+corruption, armed conflict and polarization are on the agenda of governments and
+corporations and on the minds of people. We are on the road to finding solutions for these
+pressing issues, but some nations are more able to adapt to the ever changing world than
+others. Nations suffering from poverty and oppression cannot meet the requirements needed
+to change. We are not alone in this world, and we cannot save the globe if not all countries
+can equally contribute. By limiting economic inequalities, increasing the amount of
+democratic nations and amplifying the unheard voices of minorities we can work towards a
+better world and a further developed global community. The 3rd edition of The Kandinsky
+Model United Nations therefore wishes to debate this theme. The Organising Committee
+believes this conference will lead to sustainable solutions and ideas. Let's join together to
+think, consider and debate, as we can only solve this issue together.</p>
+    </div>
+  </section>
+  <section class="flex flex-wrap justify-center shrink mb-24">
+    <div class="sm:w-1/2 mx-5 h-min px-auto">
+      <h2 class="text-2xl text-center text-primary font-semibold pb-4">Registrations</h2>
+      <p class="text-lg indent-6">If you are interested to register as a school or single delegate, please fill out this <a class="underline text-blue-500" href="registration_form/Registration_forms_SkyMUN_2024.pdf">Registration form</a> and mail it to our email account, skymunnijmegen@gmail.com.</p>
+    </div>
+  </section>
+  <footer class="border-t-2 border-t-contrast h-20">
+    <div class="flex mx-auto w-1/2 place-content-center space-x-2 my-2 text-center">
+      <img alt="Image" src="/imag/SkyMUN_Logo_Blue.svg" class="h-12 sm:h-16">
+      <div class="h-18">
+        <p3 class="text-primary">Contact us at:</p3>
+        <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="ddaeb6a4b0a8b3b3b4b7b0b8bab8b39dbab0bcb4b1f3beb2b0">skymunnijmegen@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+  <style>
+    [x-cloak] { display: none !important; }
+  </style>
+  <script data-cfasync="false" src="/email-decode.min.js"></script>
+</body>
+</html>

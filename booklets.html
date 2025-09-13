@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SkyMUN 2025</title>
+  <meta name="description" content="SkyMUN is Kandinsky College's very own Model United Nations event for experienced and new delegates alike.">
+  <meta name="robots" content="index, follow">
+  
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      font-family: 'Libre Baskerville', serif;
+      background-color: #f4f4f4;
+    }
+
+    /* Header Section */
+    .hero-section {
+      background-color: #4a6eac;
+      color: white;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 40px; /* Original padding for larger screens */
+      position: relative;
+      flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    }
+    .hero-section h1 {
+      font-size: 36px; /* Original font size for larger screens */
+      margin-left: 20px; /* Original margin for larger screens */
+    }
+    .hero-section .sub-title {
+      font-size: 16px;
+      text-align: right;
+    }
+    .hero-section img {
+      height: 80px; /* Original image size for larger screens */
+    }
+    .header-left {
+      display: flex;
+      align-items: center;
+      flex: 1; /* Allow the logo and title to grow */
+    }
+    .header-right {
+      display: flex;
+      align-items: center;
+      flex: 1; /* Allow subtitle to grow */
+      justify-content: flex-end; /* Align subtitle to the right */
+    }
+
+    /* Navigation bar */
+    .menu-balk {
+      background-color: #f0f0f0;
+      display: flex;
+      justify-content: space-around;
+      padding: 10px 0;
+      border-top: 1px solid #c09f70;
+      border-bottom: 1px solid #c09f70;
+      flex-wrap: wrap; /* Allow wrapping on smaller screens */
+    }
+    .menu-balk a {
+      padding: 0 15px; /* Original padding for larger screens */
+      color: #2b4e8c;
+      text-decoration: none;
+      font-size: 18px; /* Original font size for larger screens */
+    }
+    .menu-balk a:hover {
+      text-decoration: underline;
+    }
+    .menu-balk a::after {
+      content: '';
+      border-left: 2px solid #c09f70;
+      height: 100%;
+      margin-left: 15px;
+    }
+    .menu-balk a:last-child::after {
+      display: none;
+    }
+
+    /* Main Content Section with Document Link */
+    .document-link {
+      background-color: white;
+      color: black;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 24px;
+      padding: 20px; /* Added padding */
+      text-align: center; /* Center text for better layout */
+    }
+    .document-link a {
+      color: #2b4e8c;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .document-link a:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    footer {
+      background-color: #2b4e8c;
+      color: white;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    footer .footer-content {
+      display: flex;
+      justify-content: space-between;
+      max-width: 1200px;
+      margin: 0 auto;
+      flex-wrap: wrap; /* Allow footer items to wrap */
+    }
+    footer .footer-content div {
+      width: 30%;
+      text-align: left;
+      margin-bottom: 20px; /* Add spacing between footer items */
+    }
+    footer p {
+      margin: 5px 0;
+    }
+    footer .vertical-line {
+      border-left: 2px solid white;
+      height: 100px;
+      margin: 0 15px;
+    }
+    footer .footer-content div:nth-child(2)::after {
+      content: '';
+      display: block;
+      border-left: 2px solid white;
+      height: 100px;
+      position: absolute;
+    }
+
+    /* Copyright */
+    footer .copyright {
+      margin-top: 30px;
+      font-size: 14px;
+    }
+
+    /* Media Queries for responsiveness */
+    @media (max-width: 768px) {
+      .hero-section {
+        padding: 10px 20px; /* Adjusted padding for mobile */
+        flex-direction: column; /* Stack items vertically */
+        align-items: flex-start; /* Align items to the start */
+      }
+      .hero-section h1 {
+        font-size: 24px; /* Adjust header size for mobile */
+        margin-left: 10px; /* Reduced margin */
+      }
+      .hero-section img {
+        height: 60px; /* Adjusted image size for mobile */
+      }
+      .menu-balk {
+        flex-direction: column; /* Stack navigation items vertically */
+        align-items: center; /* Center align */
+      }
+      .menu-balk a {
+        padding: 8px 0; /* Adjust padding for mobile */
+        font-size: 16px; /* Smaller font size for mobile */
+      }
+      .document-link {
+        height: auto; /* Allow the document link section to resize */
+        font-size: 20px; /* Adjusted font size for better mobile readability */
+      }
+      footer .footer-content div {
+        width: 100%; /* Full width on small screens */
+        text-align: center; /* Center text */
+      }
+      footer .vertical-line {
+        display: none; /* Hide vertical lines on mobile */
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header Section -->
+  <div class="hero-section">
+    <div class="header-left">
+      <img alt="SkyMUN Logo" src="/imag/IMG_0964.png">
+      <h1>SkyMUN 2024</h1>
+    </div>
+    <div class="header-right">
+      <h2 class="sub-title">Registrations are open!</h2>
+    </div>
+  </div>
+
+  <!-- Navigation -->
+  <nav class="menu-balk">
+    <a href="/index.html">Home</a>
+    <a href="/topics.html">Topics</a>
+    <a href="/registration.html">Registration</a>
+    <a href="/schedule.html">Schedule</a>
+    <a href="/sponsors.html">Sponsors</a>
+    <a href="/booklets.html">Booklets</a>
+    <a href="/terms-and-conditions.html">Terms & Conditions</a>
+  </nav>
+
+  <!-- Main Content: Link to Document -->
+  <div class="document-link">
+    <a href="/booklets/Rules of Procedure SkyMUN 2024.pdf" target="_blank">Rules of Procedure</a>.
+    <a href="/booklets/Beginner delegate booklet SkyMUN 2024.pdf" target="_blank">Beginner Delegate Booklet</a>.
+    <a href="/booklets/Information Booklet SkyMUN 2024.pdf" target="_blank">Information Booklet</a>.
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div>
+        <p><strong>Address:</strong><br> Malderburchtstraat 11<br> 6535 ND Nijmegen, The Netherlands</p>
+        <p><strong>Public Transport:</strong><br> Bus Stop: Irene Vorrinkstraat<br> Bus 6, Direction: Station Dukenburg</p>
+      </div>
+      <div class="vertical-line"></div>
+      <div>
+        <p><strong>Contact:</strong><br> skymunnijmegen@gmail.com</p>
+      </div>
+      <div class="vertical-line"></div>
+      <div>
+        <p><strong>Terms and Conditions:</strong><br> You must agree to our Terms and Conditions to participate.</p>
+      </div>
+    </div>
+    <p class="copyright">© Copyright SkyMUN 2025. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
